@@ -1,0 +1,21 @@
+file,planted_problem
+invoice_01.pdf,none
+invoice_02.pdf,none
+invoice_03.pdf,total does not match line items
+invoice_04.pdf,none
+invoice_05.pdf,none
+invoice_06.pdf,none
+invoice_07.pdf,GST calculated at wrong rate
+invoice_08.pdf,none
+invoice_09.pdf,none
+invoice_10.pdf,none
+invoice_11.pdf,duplicate invoice number (same as invoice 2)
+invoice_12.pdf,none
+invoice_13.pdf,none
+invoice_14.pdf,none
+invoice_15.pdf,missing vendor GSTIN
+invoice_16.pdf,none
+invoice_17.pdf,none
+invoice_18.pdf,invoice date in the future
+invoice_19.pdf,none
+invoice_20.pdf,none
